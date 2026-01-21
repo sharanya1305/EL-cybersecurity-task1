@@ -26,7 +26,7 @@ sabotage.
 • Web Applications — login pages, forms, file uploads (e.g., SQLi, XSS).
 • Mobile Apps — insecure storage, improper cert validation, IPC weaknesses.
 • APIs — exposed endpoints, broken auth, rate limiting issues.
-• Networks — open ports, weak Wi■Fi encryption, misconfigured firewalls.
+• Networks — open ports, weak Wi-Fi encryption, misconfigured firewalls.
 • Cloud Infrastructure — misconfigured storage (S3 buckets), excessive permissions, insecure
 IAM.
 • Endpoints — user devices (laptops, phones) with malware risk.
